@@ -1,4 +1,4 @@
-We are going to setup rutorrent and filemanager plugins on a raspabbery PI 4 using docker and the rutorrent-dock project
+We are going to setup rutorrent and filemanager plugins on a Raspbbery Pi 4 using docker and the rutorrent-dock project
 
 This guide was written using the ARM based image for [Rasperry Pi4 from Kali Linux](https://www.kali.org/docs/arm/raspberry-pi-4/) but should apply for any Debian based distro.
 
