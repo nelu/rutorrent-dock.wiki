@@ -17,7 +17,7 @@ See: https://docs.docker.com/compose/install/#install-using-pip
 We are going to use the master branch from the project repository, but using a tag release is recommended
 ``` shell
 kali@kali:~$  git clone https://github.com/nelu/rutorrent-dock.git && cd rutorrent-dock \
- && chown 1000:1000 -R "./bt"
+ && chown 1000:1000 -R ./bt && chown -R 775 ./bt
 Cloning into 'rutorrent-dock'...
 remote: Enumerating objects: 277, done.
 remote: Counting objects: 100% (277/277), done.
