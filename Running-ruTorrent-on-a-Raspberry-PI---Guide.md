@@ -2,11 +2,11 @@ We are going to setup rutorrent and filemanager plugins on a Raspberry Pi 4 usin
 
 This guide was written using the ARM based image for [Rasperry Pi4 from Kali Linux](https://www.kali.org/docs/arm/raspberry-pi-4/) but should apply for any Debian based distro.
 
-#### 1. Checking local setup
+#### 1. Checking your local setup
 
 This guide assumes you already have:
 - setup your system's clock date and time properly or you will encounter errors related to ssl certificates, see: `timedatectl set-time `
-- installed Docker CE and setup working from a non root account, if not check out these resources before going any further: https://docs.docker.com/engine/install/debian/ and https://www.kali.org/docs/containers/installing-docker-on-kali/
+- installed Docker CE and docker is working from a non root account, if not check out these resources before going any further: https://docs.docker.com/engine/install/debian/ and https://www.kali.org/docs/containers/installing-docker-on-kali/
 - installed `docker-compose`, if not install it using pip: 
 ```
 sudo pip3 install docker-compose
