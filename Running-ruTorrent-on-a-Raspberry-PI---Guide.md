@@ -52,4 +52,4 @@ If everything went ok, ruTorrent should be accessible at ```http://localhost/```
 #### 4. Configuration for your rutorrent-dock setup
 By default all downloads are stored `./bt/data/downloads` directory and the persistent data is stored inside `./bt` dir.
 
-You can edit these paths and more in  the `.env` configuration file
+You can edit these paths and more in  the `.env` configuration file. See the project [README](https://github.com/nelu/rutorrent-dock/blob/master/README.md) for more configuration options information
